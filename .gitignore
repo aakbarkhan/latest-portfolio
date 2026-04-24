@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env.local
+
+# Local resume generation files
+scripts/
+resume_render/
+resume_render_lo/
+resume_render_direct/
+resume_pdf_render/
+Akbar_Khan_Full_Stack_Developer_Resume.docx
+Akbar_Khan_Full_Stack_Developer_Resume.pdf
+Akbar_Khan_Full_Stack_Developer_Resume_QA.pdf
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
